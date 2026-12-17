@@ -1,0 +1,3 @@
+I configured and examined my IPv4 network.
+I managed background processes in Ubuntu.
+I created and managed a Git repository.
